@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- html2canvas -->
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <h1>Profile Card Generator</h1>
+        <p>Upload or paste image URL — download profile cards instantly</p>
+    </header>
+
+    <!-- FORM -->
+    <section class="form-section">
+        <h2>Create Profile</h2>
+
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="role" placeholder="Role">
+        <textarea id="bio" placeholder="Short Bio"></textarea>
+
+        <label class="label">Upload Image (Offline)</label>
+        <input type="file" id="photoFile" accept="image/*">
+
+        <label class="label">OR Image URL (Online)</label>
+        <input type="text" id="photoUrl" placeholder="https://example.com/image.jpg">
+
+        <button id="generateBtn">Generate Card</button>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards-section" id="cardsSection"></section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <h2>About</h2>
+        <p>
+            This UI supports both online and offline images.
+            All images are converted to Base64 for secure downloading.
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.hero p {
+    opacity: 0.9;
+}
+
+/* FORM */
+.form-section {
+    max-width: 420px;
+    margin: auto;
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    padding: 22px;
+    border-radius: 16px;
+}
+
+.form-section h2 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.label {
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+textarea {
+    resize: none;
+    height: 65px;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #111;
+    color: white;
+    cursor: pointer;
+}
+
+/* CARDS */
+.cards-section {
+    margin: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.profile-card {
+    width: 260px;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 18px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.profile-card img {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffd166;
+}
+
+.profile-card h3 {
+    margin: 8px 0 2px;
+}
+
+.profile-card span {
+    font-size: 13px;
+    color: #ffd166;
+}
+
+.profile-card p {
+    margin-top: 8px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.download-btn {
+    margin-top: 12px;
+    padding: 7px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+    background: #ffd166;
+    color: #000;
+    border: none;
+    cursor: pointer;
+}
+
+/* ABOUT */
+.about {
+    max-width: 600px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 0 20px;
+    opacity: 0.9;
+}

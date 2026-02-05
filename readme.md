@@ -1,5 +1,11 @@
 # 🎨 Profile Card Generator
 
+ ## 🌐 Live Demo
+
+👉https://asmit2464-dev.github.io/profile-card-generator/
+
+
+
 A modern and responsive **Profile Card Generator** built using **HTML, CSS, and JavaScript**.  
 Users can create profile cards using **offline images (upload)** or **online image URLs**, generate multiple cards, and **download each card as an image**.
 
